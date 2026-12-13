@@ -25,3 +25,9 @@ dofile(os.getenv("HOME") .. "/.config/hypr/titanium.lua")
 | Super + Shift + E | Dolphin |
 
 [Hyprland 0.55.2 example](https://github.com/hyprwm/Hyprland/blob/v0.55.2/example/hyprland.lua)
+
+## Testler / Tests
+
+```sh
+bash test-check.sh
+```
