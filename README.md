@@ -31,3 +31,15 @@ dofile(os.getenv("HOME") .. "/.config/hypr/titanium.lua")
 ```sh
 bash test-check.sh
 ```
+
+## Tema önizlemesi / Theme preview
+
+~~~sh
+lua5.4 preview.lua tr compact
+lua5.4 preview.lua us spacious > titanium-preview.lua
+bash test-preview.sh
+~~~
+
+Normal, compact veya spacious düzenini seç. Çıktıyı gözden geçir. Mevcut masaüstü ayarları otomatik olarak değişmez.
+
+The Lua generator prints a fragment for inspection. Use a supported two-letter keyboard layout. Compact uses 2/4 px gaps, normal 5/10 and spacious 8/16. Keep your original configuration and try the generated file separately.
