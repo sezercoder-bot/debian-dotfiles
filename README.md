@@ -43,3 +43,14 @@ bash test-preview.sh
 Normal, compact veya spacious düzenini seç. Çıktıyı gözden geçir. Mevcut masaüstü ayarları otomatik olarak değişmez.
 
 The Lua generator prints a fragment for inspection. Use a supported two-letter keyboard layout. Compact uses 2/4 px gaps, normal 5/10 and spacious 8/16. Keep your original configuration and try the generated file separately.
+
+## Renk kartı / Contrast preview
+
+~~~sh
+node palette.mjs kitty/titanium.conf > preview.html
+node --test palette.test.mjs
+~~~
+
+Node.js 20+ ile HTML dosyasını üretip tarayıcıda aç. Kitty ayarların değişmez. Seçim, terminal ve sekme çiftleriyle 16 ANSI rengi görüntülenir.
+
+Reads literal six-digit hex settings from one file without executing includes. Exit 3 flags a foreground/background pair below the project's 4.5 contrast target. Exit 1 means a required color is missing or unreadable. The HTML is still written for a low-contrast palette.
