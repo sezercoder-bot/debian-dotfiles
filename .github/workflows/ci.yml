@@ -25,14 +25,10 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Lint shell scripts with shellcheck
-        run: shellcheck check.sh test-check.sh test-preview.sh
-
-      - name: Run dependency check tests
-        run: bash test-check.sh
-
-      - name: Run Hyprland Lua preview tests
-        run: bash test-preview.sh
-
-      - name: Run Kitty palette contrast tests
-        run: node --test
+      - name: Run lint, shell, Lua, and Node tests via Makefile
+        run: |
+          make check
+          make preview palette
+          test -s titanium-preview.lua
+          test -s preview.html
+          make clean
